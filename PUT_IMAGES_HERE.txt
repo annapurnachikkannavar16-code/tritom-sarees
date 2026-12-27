@@ -1,0 +1,5 @@
+Save the 4 generated saree images from the chat into this folder with these exact filenames:
+1. hero-banarasi.png
+2. kanjeevaram.png
+3. organza.png
+4. silk-collection.png
